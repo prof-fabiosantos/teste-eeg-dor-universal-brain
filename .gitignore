@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+cache/
+dados_dor/
+log_dor.txt
+log_tutorial.txt
+eeg_meg_decoding.ipynb
+rodar_tutorial.py
+resultado_eeg_meg.png

@@ -1,0 +1,178 @@
+[32m2026-12-14 08:52:00.192 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:00.203 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:00.203 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:00.205 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:05.202 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:05.202 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:05.202 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:05.202 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:05.419 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:05.419 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:05.419 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:05.421 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:07.746 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:07.748 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:07.748 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+[32m2026-12-14 08:52:07.748 -04:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m397[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+2026-12-14 08:52:11 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:52:21 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:52:31 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:52:32 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[   33s] sub-001 ok, 16 pulsos
+2026-12-14 08:52:33 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:52:40 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:52:50 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:52:51 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[   53s] sub-002 ok, 16 pulsos
+2026-12-14 08:52:53 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:53:00 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:53:11 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:53:12 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[   74s] sub-003 ok, 16 pulsos
+2026-12-14 08:53:15 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:53:21 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:53:34 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:53:34 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[   96s] sub-004 ok, 16 pulsos
+2026-12-14 08:53:37 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:53:43 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:53:54 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:53:55 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  116s] sub-005 ok, 16 pulsos
+2026-12-14 08:53:57 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:54:03 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:54:13 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:54:14 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  136s] sub-006 ok, 16 pulsos
+2026-12-14 08:54:16 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:54:22 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:54:33 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:54:34 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  155s] sub-007 ok, 16 pulsos
+2026-12-14 08:54:36 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:54:42 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:54:52 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:54:53 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  175s] sub-008 ok, 16 pulsos
+2026-12-14 08:54:56 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:55:03 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:55:14 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:55:15 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  197s] sub-009 ok, 16 pulsos
+2026-12-14 08:55:18 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:55:27 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:55:41 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:55:42 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  224s] sub-010 ok, 16 pulsos
+2026-12-14 08:55:45 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:55:52 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:56:06 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:56:07 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  249s] sub-011 ok, 16 pulsos
+2026-12-14 08:56:09 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:56:16 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:56:27 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:56:28 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  269s] sub-012 ok, 16 pulsos
+2026-12-14 08:56:30 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:56:37 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:56:48 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:56:49 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  290s] sub-013 ok, 16 pulsos
+2026-12-14 08:56:51 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:56:58 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:57:08 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:57:09 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  311s] sub-014 ok, 16 pulsos
+2026-12-14 08:57:12 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:57:22 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:57:34 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:57:35 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  337s] sub-015 ok, 16 pulsos
+2026-12-14 08:57:38 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:57:44 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:57:56 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:57:57 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  358s] sub-016 ok, 16 pulsos
+2026-12-14 08:57:59 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:58:07 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:58:18 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:58:19 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  381s] sub-017 ok, 16 pulsos
+2026-12-14 08:58:23 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:58:35 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:58:55 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:58:56 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  419s] sub-018 ok, 16 pulsos
+2026-12-14 08:59:00 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:59:07 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:59:18 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:59:20 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  441s] sub-019 ok, 16 pulsos
+2026-12-14 08:59:22 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:59:30 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:59:43 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:59:45 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  466s] sub-020 ok, 16 pulsos
+2026-12-14 08:59:47 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 08:59:55 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:00:07 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:00:08 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  490s] sub-021 ok, 16 pulsos
+2026-12-14 09:00:10 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:00:17 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:00:27 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:00:28 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  510s] sub-022 ok, 16 pulsos
+2026-12-14 09:00:30 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:00:36 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:00:48 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:00:49 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  531s] sub-023 ok, 16 pulsos
+2026-12-14 09:00:51 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:01:00 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:01:12 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:01:13 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  555s] sub-024 ok, 16 pulsos
+2026-12-14 09:01:16 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:01:25 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:01:39 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:01:40 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  581s] sub-025 ok, 16 pulsos
+2026-12-14 09:01:42 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:01:49 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:02:00 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+2026-12-14 09:02:01 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0, 150.0, 180.0, 200.0, 240.0, 250.0, 300.0, 300.0]
+[  603s] sub-026 ok, 16 pulsos
+[  633s] 64 sinal: 0.683 IC[0.633 0.73 ] AUC 0.739 sens 0.618 esp 0.748
+[  638s] 64 UBM tiny: 0.826 IC[0.781 0.867] AUC 0.898 sens 0.760 esp 0.892
+[  643s] 64 embaralhado0: 0.678 IC[0.644 0.713] AUC 0.735 sens 0.651 esp 0.704
+[  648s] 64 embaralhado1: 0.673 IC[0.633 0.712] AUC 0.702 sens 0.639 esp 0.707
+[  654s] 64 embaralhado2: 0.678 IC[0.636 0.719] AUC 0.740 sens 0.649 esp 0.707
+[  672s] 64 UBM base: 0.840 IC[0.791 0.882] AUC 0.903 sens 0.781 esp 0.899
+[  676s] 64 ERP: 0.740 IC[0.685 0.792] AUC 0.771 sens 0.627 esp 0.853
+[  680s] 64 sinal CONTROLE NEGATIVO: 0.519 IC[0.493 0.548]
+[  684s] 64 ERP CONTROLE NEGATIVO: 0.486 IC[0.448 0.524]
+[  701s] 64 UBM base CONTROLE NEGATIVO: 0.550 IC[0.526 0.576]
+[  702s] 4 sinal: 0.647 IC[0.6   0.694] AUC 0.686 sens 0.589 esp 0.704
+[  704s] 4 UBM tiny: 0.671 IC[0.629 0.712] AUC 0.726 sens 0.642 esp 0.700
+[  705s] 4 embaralhado0: 0.612 IC[0.575 0.65 ] AUC 0.643 sens 0.594 esp 0.630
+[  706s] 4 embaralhado1: 0.587 IC[0.55  0.623] AUC 0.623 sens 0.546 esp 0.627
+[  707s] 4 embaralhado2: 0.582 IC[0.543 0.62 ] AUC 0.621 sens 0.553 esp 0.611
+[  709s] 4 UBM base: 0.697 IC[0.665 0.728] AUC 0.762 sens 0.639 esp 0.755
+[  709s] 4 ERP: 0.552 IC[0.517 0.589] AUC 0.552 sens 0.524 esp 0.579
+[  710s] 4 sinal CONTROLE NEGATIVO: 0.529 IC[0.51 0.55]
+[  710s] 4 ERP CONTROLE NEGATIVO: 0.452 IC[0.417 0.486]
+[  712s] 4 UBM base CONTROLE NEGATIVO: 0.535 IC[0.51  0.561]
+[  712s] ('64', 'UBM base', 'sinal', {'diff': 0.15745192307692307, 'p': 2.8658155359420863e-05, 'wins': 22, 'ties': 2})
+[  712s] ('64', 'UBM base', 'ERP', {'diff': 0.09975961538461539, 'p': 0.0018870193421188575, 'wins': 19, 'ties': 2})
+[  712s] ('64', 'UBM tiny', 'ERP', {'diff': 0.08533653846153846, 'p': 0.001505023196899388, 'wins': 17, 'ties': 4})
+[  712s] ('64', 'UBM base', 'UBM tiny', {'diff': 0.014423076923076924, 'p': 0.22969807450357915, 'wins': 12, 'ties': 7})
+[  712s] ('64', 'UBM tiny', 'embaralhado0', {'diff': 0.14783653846153846, 'p': 1.0121314305461549e-05, 'wins': 25, 'ties': 0})
+[  712s] ('4', 'UBM base', 'sinal', {'diff': 0.05048076923076923, 'p': 0.05772997867649938, 'wins': 16, 'ties': 2})
+[  712s] ('4', 'UBM base', 'ERP', {'diff': 0.14543269230769232, 'p': 3.0305537486670008e-05, 'wins': 23, 'ties': 2})
+[  712s] ('4', 'UBM tiny', 'ERP', {'diff': 0.11899038461538461, 'p': 0.0001355424966321537, 'wins': 20, 'ties': 3})
+[  712s] ('4', 'UBM base', 'UBM tiny', {'diff': 0.026442307692307692, 'p': 0.14475617382090364, 'wins': 15, 'ties': 1})
+[  712s] ('4', 'UBM tiny', 'embaralhado0', {'diff': 0.05889423076923077, 'p': 0.016066598733786432, 'wins': 15, 'ties': 2})
+[  712s] N2 201 ms -8.2 uV; P2 334 ms 6.1 uV
+[  712s] fim
