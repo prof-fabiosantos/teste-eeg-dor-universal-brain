@@ -6,7 +6,7 @@ Este repositório contém tudo o que é preciso para entender e reproduzir um te
 
 > A partir de 1 segundo de EEG, dá para saber se uma pessoa acabou de receber um pulso de laser doloroso ou se estava em repouso, quando o classificador nunca viu essa pessoa?
 
-**Relatório completo e ilustrado:** [`relatorio/teste-eeg-dor.html`](relatorio/teste-eeg-dor.html). O GitHub mostra só o código desse arquivo; para ler a página, baixe-o e abra no navegador.
+**Relatório completo e ilustrado:** [prof-fabiosantos.github.io/teste-eeg-dor-universal-brain](https://prof-fabiosantos.github.io/teste-eeg-dor-universal-brain/)
 
 ![Primeiro teste: acerto por método e resposta média em Cz](resultado_dor_eeg.png)
 
@@ -97,6 +97,13 @@ Este repositório **não** redistribui as gravações nem os pesos do modelo. Os
 | Pesos base | [facebook/universal-brain-base](https://huggingface.co/facebook/universal-brain-base), revisão `dacd78fe5461a94a094c3fbba84858eff74de3a7` | CC BY-NC 4.0 |
 
 Nós não coletamos dados. O consentimento dos participantes e a aprovação ética estão descritos nos artigos 1 e 3.
+
+## Licença
+
+- **Código** (`.py`, `requirements.txt`): [MIT](LICENSE).
+- **Relatório, textos, figuras e resultados** (`relatorio/*.html`, `relatorio/dados.json`, `README.md`, `.json`, `.csv`, `.png`): [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Pode reutilizar e adaptar, desde que cite o autor.
+
+Essas licenças não alcançam as gravações nem o modelo, que seguem as licenças da tabela acima. Os pesos do modelo são só para uso não comercial.
 
 ## Referências
 

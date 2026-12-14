@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "Se usar este trabalho, cite-o como abaixo, junto com os autores dos dados e do modelo."
 title: "Teste do Universal Brain Model com EEG de estímulo doloroso"
 type: software
+license: MIT
+url: "https://prof-fabiosantos.github.io/teste-eeg-dor-universal-brain/"
 authors:
   - given-names: Fabio
     family-names: Santos
